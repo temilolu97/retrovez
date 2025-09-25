@@ -17,7 +17,7 @@ const Footer = () => {
               <span className="text-2xl font-black bg-gradient-to-r from-cyan-400 to-blue-500 bg-clip-text text-transparent">RETROVEZ ENTERPRISE</span>
             </div>
             <p className="text-gray-300 mb-4">
-              Your trusted destination for premium smartphones, powerful laptops, and essential gadgets. 
+              Your trusted destination for premium smartphones, powerful laptops, and essential gadgets.
               We deliver technology that empowers your lifestyle from productivity to entertainment all at unbeatable prices.
             </p>
             <p className="text-gray-300">
@@ -52,15 +52,16 @@ const Footer = () => {
             <h3 className="text-lg font-semibold mb-4">Contact Us</h3>
             <div className="space-y-2 text-gray-300">
               <p>
-                <strong>Phone:</strong> +234 902 506 1712
+                <strong>Phone:</strong>  +234 906 403 7231
               </p>
               <p>
                 <strong>Email:</strong> info@retrovezenterprise.com
               </p>
               <p>
                 <strong>Address:</strong><br />
-                10, Olaide Benson Street<br />
-                Onipanu, Lagos State, Nigeria
+                8, HON. OTIOLOWO STREET, OPP. MODEL
+                COLLEGE, 1 OKE IRA, AJAH, AJAH, LAGOS
+                STATE, NIGERIA
               </p>
             </div>
           </div>
