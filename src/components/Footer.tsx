@@ -55,7 +55,7 @@ const Footer = () => {
                 <strong>Phone:</strong>  +234 906 403 7231
               </p>
               <p>
-                <strong>Email:</strong> info@retrovezenterprise.com
+                <strong>Email:</strong> info@retrovez-enterprise.com
               </p>
               <p>
                 <strong>Address:</strong><br />
